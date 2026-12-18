@@ -1,0 +1,26 @@
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'tximport', 'GenomicFeatures'
+also installing the dependencies ‘Rhtslib’, ‘cigarillo’, ‘RCurl’, ‘rjson’, ‘Rsamtools’, ‘GenomicAlignments’, ‘BiocIO’, ‘restfulr’, ‘rtracklayer’
+
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/Rhtslib_3.10.0.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/cigarillo_1.4.0.tgz'
+trying URL 'https://cloud.r-project.org/bin/macosx/big-sur-x86_64/contrib/4.6/RCurl_1.98-1.20.tgz'
+trying URL 'https://cloud.r-project.org/bin/macosx/big-sur-x86_64/contrib/4.6/rjson_0.2.23.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/Rsamtools_2.30.1.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/GenomicAlignments_1.50.0.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/BiocIO_1.24.0.tgz'
+trying URL 'https://cloud.r-project.org/bin/macosx/big-sur-x86_64/contrib/4.6/restfulr_0.0.17.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/rtracklayer_1.74.0.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/tximport_1.42.0.tgz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/bin/macosx/big-sur-x86_64/contrib/4.6/GenomicFeatures_1.65.0.tgz'
+package ‘Rhtslib’ successfully unpacked and SHA256 sums checked
+package ‘cigarillo’ successfully unpacked and SHA256 sums checked
+package ‘Rsamtools’ successfully unpacked and SHA256 sums checked
+package ‘GenomicAlignments’ successfully unpacked and SHA256 sums checked
+package ‘BiocIO’ successfully unpacked and SHA256 sums checked
+package ‘rtracklayer’ successfully unpacked and SHA256 sums checked
+package ‘tximport’ successfully unpacked and SHA256 sums checked
+package ‘GenomicFeatures’ successfully unpacked and SHA256 sums checked
+
+The downloaded binary packages are in
+	/var/folders/vn/k8ndymz56xx7f131rjv1b_580000gn/T//RtmpItNmBw/downloaded_packages

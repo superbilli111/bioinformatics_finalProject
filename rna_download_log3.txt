@@ -1,0 +1,1 @@
+scripts/02a_rna_download.sh: line 39: KO_rep1_SRR28733427_1: unbound variable

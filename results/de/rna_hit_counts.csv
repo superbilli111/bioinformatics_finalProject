@@ -1,0 +1,5 @@
+method,n_sig
+DESeq2,590
+edgeR_QL,9
+limma_voom,0
+Welch_t,0

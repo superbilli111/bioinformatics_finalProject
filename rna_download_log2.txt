@@ -1,0 +1,26 @@
+PASS: already downloaded data/raw/fastq/KO_rep1_SRR28733427_1.fastq.gz
+PASS: already downloaded data/raw/fastq/KO_rep1_SRR28733427_2.fastq.gz
+PASS: already downloaded data/raw/fastq/KO_rep2_SRR28733426_1.fastq.gz
+Downloading KO_rep2 (SRR28733426) mate 2 ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0   199    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0
+curl: (22) The requested URL returned error: 403
+WARN: failed to download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR287/026/SRR28733426/SRR28733426_2.fastq.gz
+PASS: already downloaded data/raw/fastq/KO_rep3_SRR28733425_1.fastq.gz
+PASS: already downloaded data/raw/fastq/KO_rep3_SRR28733425_2.fastq.gz
+PASS: already downloaded data/raw/fastq/WT_rep1_SRR28733430_1.fastq.gz
+Downloading WT_rep1 (SRR28733430) mate 2 ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0
+curl: (56) Recv failure: Connection reset by peer
+WARN: failed to download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR287/030/SRR28733430/SRR28733430_2.fastq.gz
+PASS: already downloaded data/raw/fastq/WT_rep2_SRR28733429_1.fastq.gz
+PASS: already downloaded data/raw/fastq/WT_rep2_SRR28733429_2.fastq.gz
+PASS: already downloaded data/raw/fastq/WT_rep3_SRR28733428_1.fastq.gz
+PASS: already downloaded data/raw/fastq/WT_rep3_SRR28733428_2.fastq.gz
+
+==== 02a_rna_download.sh self-checks ====
+WARN: found 10/12 fastq.gz files in data/raw/fastq -- re-run this script to retry missing files
+Total downloaded size: 4 GB (approx)

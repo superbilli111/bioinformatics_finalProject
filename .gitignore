@@ -1,0 +1,11 @@
+data/raw/
+data/processed/salmon/
+data/ref/
+*.fastq.gz
+*.rar
+*.zip
+*.rds
+salmon_index/
+.Rhistory
+.RData
+.DS_Store

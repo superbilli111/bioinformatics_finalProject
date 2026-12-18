@@ -1,0 +1,19 @@
+Warning message:
+replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’ 
+Fetching supplementary files for GSE264294 ...
+Found supplementary files:
+[1] "data/raw/geo/GSE264294/GSE264294_gene_FPKM.txt.gz"
+WARN: could not auto-identify a count-matrix file by name. Inspect the files above manually.
+
+Checking for MaxQuant protein output files (manual download required)...
+WARN: MaxQuant files not found in data/raw.
+  Needed: proteinGroups.txt, evidence.txt
+  Source: PXD051806 / iProX IPX0008667000
+  https://www.iprox.cn/page/project.html?id=IPX0008667000
+  Download 'Database_search_result.rar' (NOT Original_data.rar), extract it,
+  and copy proteinGroups.txt and evidence.txt into data/raw
+
+==== 01_download.R self-checks ====
+WARN: RNA count matrix present at data/raw/rna_counts.csv
+WARN: proteinGroups.txt present at data/raw/proteinGroups.txt
+WARN: evidence.txt present at data/raw/evidence.txt

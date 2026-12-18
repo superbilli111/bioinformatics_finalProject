@@ -1,0 +1,10 @@
+method,n_per_group,fp_rate
+limma,3,0
+DEqMS,3,0
+Welch_t,3,0
+limma,5,0
+DEqMS,5,0
+Welch_t,5,0
+limma,10,0
+DEqMS,10,0
+Welch_t,10,0

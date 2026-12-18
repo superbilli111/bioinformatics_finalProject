@@ -1,0 +1,7 @@
+method_a,method_b,jaccard
+limma,DEqMS,0.791271347248577
+limma,Welch_t,0
+limma,MSstats,0.0158450704225352
+DEqMS,Welch_t,0
+DEqMS,MSstats,0.015552099533437
+Welch_t,MSstats,0

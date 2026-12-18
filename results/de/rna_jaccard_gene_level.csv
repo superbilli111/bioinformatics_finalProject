@@ -1,0 +1,7 @@
+method_a,method_b,jaccard
+DESeq2,edgeR_QL,0.0152542372881356
+DESeq2,limma_voom,0
+DESeq2,Welch_t,0
+edgeR_QL,limma_voom,0
+edgeR_QL,Welch_t,0
+limma_voom,Welch_t,

@@ -1,0 +1,32 @@
+INFO  [2026-12-17 16:28:54] MSstats - dataProcess function
+INFO  [2026-12-17 16:28:54] Summary method: TMP
+INFO  [2026-12-17 16:28:54] censoredInt: 0
+INFO  [2026-12-17 16:28:54] Logarithm transformation with base 2 is done
+INFO  [2026-12-17 16:28:54] Factorize in columns(GROUP, SUBJECT, GROUP_ORIGINAL, SUBJECT_ORIGINAL, FEATURE, RUN)
+Normalization based on median: OK [2026-12-17 16:28:54] 
+INFO  [2026-12-17 16:28:54] ** Log2 intensities under cutoff = 9.4605  were considered as censored missing values.
+INFO  [2026-12-17 16:28:54] ** Log2 intensities = 0 were considered as censored missing values.
+INFO  [2026-12-17 16:28:54] ** Use top100 features that have highest average of log2(intensity) across runs.
+INFO  [2026-12-17 16:28:55] 
+ # proteins: 5533
+ # peptides per protein: 1-226
+ # features per peptide: 1-1
+INFO  [2026-12-17 16:28:55] Some proteins have only one feature: 
+ A0A0B4J1G0,
+ A0A0U1RPR8,
+ A2ADA5,
+ A2AIV2,
+ A2ALW5 ...
+INFO  [2026-12-17 16:28:55] 
+                    KO WT
+             # runs  3  3
+    # bioreplicates  3  3
+ # tech. replicates  1  1
+INFO  [2026-12-17 16:28:55] Some features are completely missing in at least one condition:  
+ (Acetyl (Protein N-term))AGPGPGDQDEHYDFLFK_2_NA_NA,
+ (Acetyl (Protein N-term))AHQTGIHATEELK_3_NA_NA,
+ (Acetyl (Protein N-term))AMFEQMR_2_NA_NA,
+ (Acetyl (Protein N-term))AQQAADKYLYVDK_2_NA_NA,
+ (Acetyl (Protein N-term))AYHSAYGVHGSK_2_NA_NA ...
+INFO  [2026-12-17 16:28:55] == Start the summarization per subplot...
+INFO  [2026-12-17 16:29:30] == Summarization is done.
